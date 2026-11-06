@@ -1,5 +1,17 @@
 var NAVTREEINDEX37 =
 {
+"structcarma__cooperative__perception_1_1Position3D.html#a0a36123837e5b67dba79c55d053e2c92":[58,0,12,13,3],
+"structcarma__cooperative__perception_1_1Position3D.html#a3e841d38e6e0567cb71eedc8d55f6e73":[58,0,12,13,0],
+"structcarma__cooperative__perception_1_1Position3D.html#a3e841d38e6e0567cb71eedc8d55f6e73":[59,0,7,13,0],
+"structcarma__cooperative__perception_1_1Position3D.html#af394078671528953d9717b750a595168":[59,0,7,13,1],
+"structcarma__cooperative__perception_1_1Position3D.html#af394078671528953d9717b750a595168":[58,0,12,13,1],
+"structcarma__cooperative__perception_1_1Position3D.html#af6f8599a0929fc5a3145c3e871cd7f15":[59,0,7,13,4],
+"structcarma__cooperative__perception_1_1Position3D.html#af6f8599a0929fc5a3145c3e871cd7f15":[58,0,12,13,4],
+"structcarma__cooperative__perception_1_1Position3D.html#af757eef99fb43e020aef2683022e556c":[59,0,7,13,2],
+"structcarma__cooperative__perception_1_1Position3D.html#af757eef99fb43e020aef2683022e556c":[58,0,12,13,2],
+"structcarma__cooperative__perception_1_1PositionOffsetXYZ.html":[59,0,7,14],
+"structcarma__cooperative__perception_1_1PositionOffsetXYZ.html":[58,0,12,14],
+"structcarma__cooperative__perception_1_1PositionOffsetXYZ.html#a094715553928cccc0c23616e8f4e2654":[59,0,7,14,1],
 "structcarma__cooperative__perception_1_1PositionOffsetXYZ.html#a094715553928cccc0c23616e8f4e2654":[58,0,12,14,1],
 "structcarma__cooperative__perception_1_1PositionOffsetXYZ.html#aa3dcb323ffb16e05709b2ecef6b8ec93":[59,0,7,14,0],
 "structcarma__cooperative__perception_1_1PositionOffsetXYZ.html#aa3dcb323ffb16e05709b2ecef6b8ec93":[58,0,12,14,0],
@@ -237,17 +249,5 @@ var NAVTREEINDEX37 =
 "structguidance_1_1Config.html#a1ba61e214ef509f0c6eb3ad7244cf863":[59,0,15,0,1],
 "structguidance_1_1Config.html#a7809fad27c013c8d8314e46f22f62ca7":[59,0,15,0,0],
 "structguidance_1_1Config.html#a7809fad27c013c8d8314e46f22f62ca7":[58,0,32,0,0],
-"structlci__strategic__plugin_1_1BoundaryDistances.html":[58,0,38,0],
-"structlci__strategic__plugin_1_1BoundaryDistances.html":[59,0,18,0],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#a3d5a8c3afa280b1384e68461a0c88cba":[58,0,38,0,0],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#a3d5a8c3afa280b1384e68461a0c88cba":[59,0,18,0,0],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#a819e44f33fe671d8fd157c429ef56616":[58,0,38,0,1],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#a819e44f33fe671d8fd157c429ef56616":[59,0,18,0,1],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#a9331b5ec4fb947a7b63751494ddd024d":[59,0,18,0,4],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#a9331b5ec4fb947a7b63751494ddd024d":[58,0,38,0,4],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#ab76a47e7bffcaa87d4c822154c99033d":[58,0,38,0,2],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#ab76a47e7bffcaa87d4c822154c99033d":[59,0,18,0,2],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#af25701f8060412da31ab4f0e7707deb2":[59,0,18,0,3],
-"structlci__strategic__plugin_1_1BoundaryDistances.html#af25701f8060412da31ab4f0e7707deb2":[58,0,38,0,3],
-"structlci__strategic__plugin_1_1LCIStrategicPluginConfig.html":[58,0,38,2]
+"structlci__strategic__plugin_1_1BoundaryDistances.html":[58,0,38,0]
 };

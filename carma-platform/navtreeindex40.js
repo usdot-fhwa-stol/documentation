@@ -1,5 +1,17 @@
 var NAVTREEINDEX40 =
 {
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#a81f8138dba8391e3dcd8ba68796e664a":[59,0,31,3,12],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#a86971f9a564df2f8d41fc984d157cbea":[59,0,31,3,6],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#a86971f9a564df2f8d41fc984d157cbea":[58,0,61,3,6],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#a891d5485fb5638afe880468e124712e4":[59,0,31,3,11],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#a891d5485fb5638afe880468e124712e4":[58,0,61,3,11],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#a91ec0daa285a86eae60670e346ce5f76":[59,0,31,3,34],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#a91ec0daa285a86eae60670e346ce5f76":[58,0,61,3,34],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#a9c180f93c64f0896a26a59e6131cf845":[59,0,31,3,21],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#a9c180f93c64f0896a26a59e6131cf845":[58,0,61,3,21],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#aa4aff0077754cdbfbc5620f2f7542711":[59,0,31,3,30],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#aa4aff0077754cdbfbc5620f2f7542711":[58,0,61,3,30],
+"structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#aa84d29e3f4591a0a8d5c0feea924869a":[58,0,61,3,7],
 "structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#aa84d29e3f4591a0a8d5c0feea924869a":[59,0,31,3,7],
 "structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#ab50370f8a948d048de59e074f8f7c5bb":[59,0,31,3,15],
 "structplatooning__strategic__ihp_1_1PlatooningPluginConfig.html#ab50370f8a948d048de59e074f8f7c5bb":[58,0,61,3,15],
@@ -237,17 +249,5 @@ var NAVTREEINDEX40 =
 "structstop__and__dwell__strategic__plugin_1_1VehicleState.html#a8146aeaa91bb88d296a100021142f0c6":[59,0,41,2,1],
 "structstop__and__dwell__strategic__plugin_1_1VehicleState.html#ab1751fef1061e35e7a4edf659c18d382":[59,0,41,2,0],
 "structstop__and__dwell__strategic__plugin_1_1VehicleState.html#ab1751fef1061e35e7a4edf659c18d382":[58,0,86,3,0],
-"structstop__and__wait__plugin_1_1PointSpeedPair.html":[59,0,42,0],
-"structstop__and__wait__plugin_1_1PointSpeedPair.html":[58,0,87,0],
-"structstop__and__wait__plugin_1_1PointSpeedPair.html#a3d257f2cca23d430a1d2e9aba23bc4ad":[59,0,42,0,0],
-"structstop__and__wait__plugin_1_1PointSpeedPair.html#a3d257f2cca23d430a1d2e9aba23bc4ad":[58,0,87,0,0],
-"structstop__and__wait__plugin_1_1PointSpeedPair.html#a61c3ee612840498ba6aea200ffeb75de":[59,0,42,0,1],
-"structstop__and__wait__plugin_1_1PointSpeedPair.html#a61c3ee612840498ba6aea200ffeb75de":[58,0,87,0,1],
-"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html":[59,0,43,1],
-"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html":[58,0,89,1],
-"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a61d4e5ddebd38a6d79e7570cefafb65f":[58,0,89,1,7],
-"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a61d4e5ddebd38a6d79e7570cefafb65f":[59,0,43,1,7],
-"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a6b8043e3616dadcce737da3f62ca3c4a":[58,0,89,1,3],
-"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a6b8043e3616dadcce737da3f62ca3c4a":[59,0,43,1,3],
-"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a8dd93c17a9ba137e5007c7a074f4f0d3":[59,0,43,1,5]
+"structstop__and__wait__plugin_1_1PointSpeedPair.html":[59,0,42,0]
 };

@@ -1,5 +1,17 @@
 var NAVTREEINDEX34 =
 {
+"platooning__strategic__ihp_8h_source.html":[60,0,32,0,0,2],
+"platooning__strategic__ihp__launch_8py.html":[60,0,32,1,0],
+"platooning__strategic__ihp__launch_8py.html#a817474448b2233c58fe8f433c7475986":[60,0,32,1,0,0],
+"platooning__strategic__ihp__launch_8py_source.html":[60,0,32,1,0],
+"platooning__strategic__ihp__node_8cpp.html":[60,0,32,2,3],
+"platooning__strategic__ihp__node_8cpp_source.html":[60,0,32,2,3],
+"platooning__strategic__plugin__node__ihp_8h.html":[60,0,32,0,0,3],
+"platooning__strategic__plugin__node__ihp_8h_source.html":[60,0,32,0,0,3],
+"platooning__tactical__plugin_2src_2main_8cpp.html":[60,0,33,2,0],
+"platooning__tactical__plugin_2src_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627":[60,0,33,2,0,0],
+"platooning__tactical__plugin_2src_2main_8cpp_source.html":[60,0,33,2,0],
+"platooning__tactical__plugin_8cpp.html":[60,0,33,2,1],
 "platooning__tactical__plugin_8cpp.html#a8212f1302ee6736745dc97bb5b3caaf5":[60,0,33,2,1,0],
 "platooning__tactical__plugin_8cpp_source.html":[60,0,33,2,1],
 "platooning__tactical__plugin_8h.html":[60,0,33,0,0,0],
@@ -237,17 +249,5 @@ var NAVTREEINDEX34 =
 "sci__strategic__plugin_2src_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627":[60,0,40,2,0,0],
 "sci__strategic__plugin_2src_2main_8cpp_source.html":[60,0,40,2,0],
 "sci__strategic__plugin_8cpp.html":[60,0,40,2,1],
-"sci__strategic__plugin_8cpp.html#a066f948508e087006568cb6c9b0674a7":[60,0,40,2,1,0],
-"sci__strategic__plugin_8cpp.html#aeb7eb09c545674de7ccd8be538ee7d8e":[60,0,40,2,1,1],
-"sci__strategic__plugin_8cpp_source.html":[60,0,40,2,1],
-"sci__strategic__plugin_8hpp.html":[60,0,40,0,0],
-"sci__strategic__plugin_8hpp.html#a566a001705be58d1fa9b8b13ba6e3677":[60,0,40,0,0,2],
-"sci__strategic__plugin_8hpp.html#a566a001705be58d1fa9b8b13ba6e3677a0614364ce8a300e7a392919c4753d8a8":[60,0,40,0,0,2,2],
-"sci__strategic__plugin_8hpp.html#a566a001705be58d1fa9b8b13ba6e3677aa3ecbb35a47d32c1522462f894760117":[60,0,40,0,0,2,0],
-"sci__strategic__plugin_8hpp.html#a566a001705be58d1fa9b8b13ba6e3677ae56f9187e18e7976a4565df987d0962e":[60,0,40,0,0,2,1],
-"sci__strategic__plugin_8hpp_source.html":[60,0,40,0,0],
-"sci__strategic__plugin_8launch_8py.html":[60,0,40,1,0],
-"sci__strategic__plugin_8launch_8py.html#a671440ed74ec49fde9455203b9f02f22":[60,0,40,1,0,0],
-"sci__strategic__plugin_8launch_8py_source.html":[60,0,40,1,0],
-"sci__strategic__plugin__config_8hpp.html":[60,0,40,0,1]
+"sci__strategic__plugin_8cpp.html#a066f948508e087006568cb6c9b0674a7":[60,0,40,2,1,0]
 };

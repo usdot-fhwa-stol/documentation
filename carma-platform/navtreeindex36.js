@@ -1,5 +1,17 @@
 var NAVTREEINDEX36 =
 {
+"structapproaching__emergency__vehicle__plugin_1_1Config.html#ae1af2f64a5f86e70ea737bb9b0370cdd":[58,0,0,3,15],
+"structapproaching__emergency__vehicle__plugin_1_1Config.html#ae64572ff061924d56fa9998852a2a945":[59,0,0,2,19],
+"structapproaching__emergency__vehicle__plugin_1_1Config.html#ae64572ff061924d56fa9998852a2a945":[58,0,0,3,19],
+"structapproaching__emergency__vehicle__plugin_1_1Config.html#afe9dff631c6c75497bbecfe6f6029753":[58,0,0,3,23],
+"structapproaching__emergency__vehicle__plugin_1_1Config.html#afe9dff631c6c75497bbecfe6f6029753":[59,0,0,2,23],
+"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html":[59,0,0,3],
+"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html":[58,0,0,4],
+"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a2d25462696d7933e72bc33239c42287d":[58,0,0,4,9],
+"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a2d25462696d7933e72bc33239c42287d":[59,0,0,3,9],
+"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a530fa1cfa45c494906acb6d55da222e7":[59,0,0,3,2],
+"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a530fa1cfa45c494906acb6d55da222e7":[58,0,0,4,2],
+"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a54055d98a4a44a8b89d7e69b1c161f0b":[59,0,0,3,8],
 "structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a54055d98a4a44a8b89d7e69b1c161f0b":[58,0,0,4,8],
 "structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a632381dfd37c45c5440d7bbe8ac2b634":[59,0,0,3,7],
 "structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a632381dfd37c45c5440d7bbe8ac2b634":[58,0,0,4,7],
@@ -237,17 +249,5 @@ var NAVTREEINDEX36 =
 "structcarma__cooperative__perception_1_1MotionModelMapping.html#aecba4e9aca4ba8e68c14c24bf38f6bb5":[59,0,7,11,3],
 "structcarma__cooperative__perception_1_1Position3D.html":[58,0,12,13],
 "structcarma__cooperative__perception_1_1Position3D.html":[59,0,7,13],
-"structcarma__cooperative__perception_1_1Position3D.html#a0a36123837e5b67dba79c55d053e2c92":[59,0,7,13,3],
-"structcarma__cooperative__perception_1_1Position3D.html#a0a36123837e5b67dba79c55d053e2c92":[58,0,12,13,3],
-"structcarma__cooperative__perception_1_1Position3D.html#a3e841d38e6e0567cb71eedc8d55f6e73":[58,0,12,13,0],
-"structcarma__cooperative__perception_1_1Position3D.html#a3e841d38e6e0567cb71eedc8d55f6e73":[59,0,7,13,0],
-"structcarma__cooperative__perception_1_1Position3D.html#af394078671528953d9717b750a595168":[59,0,7,13,1],
-"structcarma__cooperative__perception_1_1Position3D.html#af394078671528953d9717b750a595168":[58,0,12,13,1],
-"structcarma__cooperative__perception_1_1Position3D.html#af6f8599a0929fc5a3145c3e871cd7f15":[59,0,7,13,4],
-"structcarma__cooperative__perception_1_1Position3D.html#af6f8599a0929fc5a3145c3e871cd7f15":[58,0,12,13,4],
-"structcarma__cooperative__perception_1_1Position3D.html#af757eef99fb43e020aef2683022e556c":[59,0,7,13,2],
-"structcarma__cooperative__perception_1_1Position3D.html#af757eef99fb43e020aef2683022e556c":[58,0,12,13,2],
-"structcarma__cooperative__perception_1_1PositionOffsetXYZ.html":[59,0,7,14],
-"structcarma__cooperative__perception_1_1PositionOffsetXYZ.html":[58,0,12,14],
-"structcarma__cooperative__perception_1_1PositionOffsetXYZ.html#a094715553928cccc0c23616e8f4e2654":[59,0,7,14,1]
+"structcarma__cooperative__perception_1_1Position3D.html#a0a36123837e5b67dba79c55d053e2c92":[59,0,7,13,3]
 };

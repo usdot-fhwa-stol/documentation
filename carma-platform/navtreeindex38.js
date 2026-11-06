@@ -1,5 +1,17 @@
 var NAVTREEINDEX38 =
 {
+"structlci__strategic__plugin_1_1BoundaryDistances.html":[59,0,18,0],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#a3d5a8c3afa280b1384e68461a0c88cba":[58,0,38,0,0],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#a3d5a8c3afa280b1384e68461a0c88cba":[59,0,18,0,0],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#a819e44f33fe671d8fd157c429ef56616":[58,0,38,0,1],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#a819e44f33fe671d8fd157c429ef56616":[59,0,18,0,1],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#a9331b5ec4fb947a7b63751494ddd024d":[59,0,18,0,4],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#a9331b5ec4fb947a7b63751494ddd024d":[58,0,38,0,4],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#ab76a47e7bffcaa87d4c822154c99033d":[58,0,38,0,2],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#ab76a47e7bffcaa87d4c822154c99033d":[59,0,18,0,2],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#af25701f8060412da31ab4f0e7707deb2":[59,0,18,0,3],
+"structlci__strategic__plugin_1_1BoundaryDistances.html#af25701f8060412da31ab4f0e7707deb2":[58,0,38,0,3],
+"structlci__strategic__plugin_1_1LCIStrategicPluginConfig.html":[58,0,38,2],
 "structlci__strategic__plugin_1_1LCIStrategicPluginConfig.html":[59,0,18,2],
 "structlci__strategic__plugin_1_1LCIStrategicPluginConfig.html#a001ab9c72909eec9d6870cbd92dfa152":[59,0,18,2,7],
 "structlci__strategic__plugin_1_1LCIStrategicPluginConfig.html#a001ab9c72909eec9d6870cbd92dfa152":[58,0,38,2,7],
@@ -237,17 +249,5 @@ var NAVTREEINDEX38 =
 "structmobilitypath__visualizer_1_1Config.html#af376c3b59af95857479404205f36d782":[59,0,23,0,5],
 "structmobilitypath__visualizer_1_1Config.html#afd7b955df119d9f83a23ffadce511e37":[58,0,47,1,6],
 "structmobilitypath__visualizer_1_1Config.html#afd7b955df119d9f83a23ffadce511e37":[59,0,23,0,6],
-"structmobilitypath__visualizer_1_1Config.html#affe1e0f398dd1cce7a23bbe7c455d102":[58,0,47,1,2],
-"structmobilitypath__visualizer_1_1Config.html#affe1e0f398dd1cce7a23bbe7c455d102":[59,0,23,0,2],
-"structmobilitypath__visualizer_1_1MarkerColor.html":[59,0,23,1],
-"structmobilitypath__visualizer_1_1MarkerColor.html":[58,0,47,2],
-"structmobilitypath__visualizer_1_1MarkerColor.html#a09d36f41edc9b58331aa05d41cf0a546":[58,0,47,2,2],
-"structmobilitypath__visualizer_1_1MarkerColor.html#a09d36f41edc9b58331aa05d41cf0a546":[59,0,23,1,2],
-"structmobilitypath__visualizer_1_1MarkerColor.html#a0ab5581a32ec44093fc7e48df3d57c21":[58,0,47,2,1],
-"structmobilitypath__visualizer_1_1MarkerColor.html#a0ab5581a32ec44093fc7e48df3d57c21":[59,0,23,1,1],
-"structmobilitypath__visualizer_1_1MarkerColor.html#ac99f33a489cec50d8fb2b2349a6a91ba":[58,0,47,2,0],
-"structmobilitypath__visualizer_1_1MarkerColor.html#ac99f33a489cec50d8fb2b2349a6a91ba":[59,0,23,1,0],
-"structmotion__computation_1_1Config.html":[59,0,25,0],
-"structmotion__computation_1_1Config.html":[58,0,50,1],
-"structmotion__computation_1_1Config.html#a0e7d38dbc0ef4808fab1d2e347dc19ec":[58,0,50,1,7]
+"structmobilitypath__visualizer_1_1Config.html#affe1e0f398dd1cce7a23bbe7c455d102":[58,0,47,1,2]
 };

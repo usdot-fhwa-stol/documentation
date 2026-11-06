@@ -1,5 +1,17 @@
 var NAVTREEINDEX33 =
 {
+"namespacespeedharm__auto__configure.html#a8184ee5276fe64d6752ceeafb5f5fd20":[58,0,85,2],
+"namespacespeedharm__auto__configure.html#aac13cfb8dd9ef6a305dc35d18003346f":[58,0,85,6],
+"namespacespeedharm__auto__configure.html#ab5c47a63f734a568ead6efeace9242ba":[58,0,85,0],
+"namespacespeedharm__auto__configure.html#abbac6d6e6a32afcce10ff5ec2dab83eb":[58,0,85,5],
+"namespacespeedharm__auto__configure.html#acb765d80c31964d6f089c581e94c5d3f":[58,0,85,13],
+"namespacespeedharm__auto__configure.html#acc02c1d42f9fedac14434ee839653c5c":[58,0,85,10],
+"namespacespeedharm__auto__configure.html#acc643a0fed34b04976fd92db53bebbf4":[58,0,85,9],
+"namespacespeedharm__auto__configure.html#af9039230f7683abbe9e036ed9c310175":[58,0,85,1],
+"namespacespeedharm__auto__configure.html#afa1fe3a30017d1d0127ba5032faef0b1":[58,0,85,11],
+"namespacestop__and__dwell__strategic__plugin.html":[58,0,86],
+"namespacestop__and__dwell__strategic__plugin.html#a61b457192fe18399ade09573cc61581d":[58,0,86,4],
+"namespacestop__and__dwell__strategic__plugin_1_1anonymous__namespace_02stop__and__dwell__strategic__plugin_8cpp_03.html":[58,0,86,0],
 "namespacestop__and__dwell__strategic__plugin_1_1anonymous__namespace_02stop__and__dwell__strategic__plugin_8cpp_03.html#af094e7f4040bb805d05e70298ef35cf9":[58,0,86,0,0],
 "namespacestop__and__wait__plugin.html":[58,0,87],
 "namespacestop__and__wait__plugin__launch.html":[58,0,88],
@@ -237,17 +249,5 @@ var NAVTREEINDEX33 =
 "platooning__strategic__ihp_8h.html#a4981ca1ef1ca25ee6ee45e07d0b0eeb1":[60,0,32,0,0,2,2],
 "platooning__strategic__ihp_8h.html#ac78f5efe59674836961e51da54ad3d41":[60,0,32,0,0,2,4],
 "platooning__strategic__ihp_8h.html#addfedfdc3618e6baacd6cf168f6f8796":[60,0,32,0,0,2,1],
-"platooning__strategic__ihp_8h.html#afdf15aba1460773c08ebf9c5bca1e593":[60,0,32,0,0,2,3],
-"platooning__strategic__ihp_8h_source.html":[60,0,32,0,0,2],
-"platooning__strategic__ihp__launch_8py.html":[60,0,32,1,0],
-"platooning__strategic__ihp__launch_8py.html#a817474448b2233c58fe8f433c7475986":[60,0,32,1,0,0],
-"platooning__strategic__ihp__launch_8py_source.html":[60,0,32,1,0],
-"platooning__strategic__ihp__node_8cpp.html":[60,0,32,2,3],
-"platooning__strategic__ihp__node_8cpp_source.html":[60,0,32,2,3],
-"platooning__strategic__plugin__node__ihp_8h.html":[60,0,32,0,0,3],
-"platooning__strategic__plugin__node__ihp_8h_source.html":[60,0,32,0,0,3],
-"platooning__tactical__plugin_2src_2main_8cpp.html":[60,0,33,2,0],
-"platooning__tactical__plugin_2src_2main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627":[60,0,33,2,0,0],
-"platooning__tactical__plugin_2src_2main_8cpp_source.html":[60,0,33,2,0],
-"platooning__tactical__plugin_8cpp.html":[60,0,33,2,1]
+"platooning__strategic__ihp_8h.html#afdf15aba1460773c08ebf9c5bca1e593":[60,0,32,0,0,2,3]
 };

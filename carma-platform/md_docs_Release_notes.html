@@ -87,8 +87,256 @@ $(document).ready(function(){initNavTree('md_docs_Release_notes.html',''); initR
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><h1><a class="anchor" id="autotoc_md154"></a>
-Version 4.14.0, released Sep 30th 2026</h1>
+Version Carma-system-4.16.0 released Nov 4th 2026</h1>
 <h2><a class="anchor" id="autotoc_md155"></a>
+Summary</h2>
+<p >The CARMA System 4.16.0 release includes the following simulation updates:</p>
+<ul>
+<li><b>Automated simulation scenarios:</b> CDASim Scenario Runner supports CARMA Platform vehicle deployment with configurable routes, start delays, spawn positions, and vehicle networks. Town10 scenarios now cover one to three CARMA vehicles and up to three infrastructure instances.</li>
+<li><b>Multi-intersection V2X configuration:</b> Scenario Runner adds infrastructure-specific sensor configurations and saved V2X-Hub configuration states. EVC SPaT forwarding can be configured using Docker DNS names instead of fixed container IP addresses.</li>
+<li>A containerized ns-3 federate integrates Eclipse MOSAIC and CDASim with ns-3 wireless network simulation. The 5G NR implementation uses ns-3 3.42, based on the CTTC ns-3-dev-v2x-v1.1 source tag, together with the 5G-LENA NR V2X module v2x-1.1. The federate manages dynamic node registration, mobility updates, radio configuration, and wireless packet delivery without interpreting application-layer message types or payload contents.</li>
+<li><b>NS-3 radio configuration:</b> CDASim and Scenario Runner support the selection and configuration of DSRC and 5G NR simulation modes.</li>
+<li><b>CARLA simulation improvements:</b> Updates to CDASim and CARMA-CARLA Integration improve multi-vehicle identification, position synchronization, ROS 2 clock publishing, and simulation startup and shutdown behavior.</li>
+<li><b>Simulation deployment and data analysis:</b> Scenario Runner adds reusable Docker Compose overrides and configurable runtime images. CDASim and CARMA Analytics FOTDA add structured log events and package CDASim analysis tools in a dedicated Docker image.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md156"></a>
+Changes to Key Existing Repositories</h1>
+<h2><a class="anchor" id="autotoc_md157"></a>
+CDASim Scenario Runner</h2>
+<p >CDASim Scenario Runner has been updated to deploy CARMA Platform vehicles and related services, configure multiple infrastructure instances, and run simulation scenarios with selectable container images and radio configurations.</p>
+<p ><b>Enhancements</b></p>
+<ul>
+<li>Add support for deploying CARMA Platform vehicles and related services using the basic simulation vehicle configuration. Each vehicle can be assigned an image version, route, start delay, spawn position, and network configuration. Town10 scenarios include one, two, and three-vehicle configurations.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/15">cdasim-scenario-runner PR #15</a></li>
+</ul>
+</li>
+<li>Generate separate sensor configurations for infrastructure instances and expand Town10 scenarios to support up to three infrastructure instances.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/18">cdasim-scenario-runner PR #18</a></li>
+</ul>
+</li>
+<li>Add saved V2X-Hub configuration states for infrastructure instances 1, 2, and 3 to configure MAP and SPaT broadcasting.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/28">cdasim-scenario-runner PR #28</a></li>
+</ul>
+</li>
+<li>Support EVC SPaT forwarding to V2X-Hub through Docker DNS hostnames and allow EVC controller configurations to be selected for each intersection.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/25">cdasim-scenario-runner PR #25</a></li>
+</ul>
+</li>
+<li>Make EVC an optional CDASim-managed service. A single EVC container can manage multiple intersection controllers when enabled.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/13">cdasim-scenario-runner PR #13</a></li>
+</ul>
+</li>
+<li>Add reusable Docker Compose overrides, network configuration support, and complete image references for simulation services.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/279">cdasim PR #279</a>, <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/21">cdasim-scenario-runner PR #21</a></li>
+</ul>
+</li>
+<li>Select the NS-3 federate configuration from the configured image tag, using the -5g-nr or -dsrc suffix.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/27">cdasim-scenario-runner PR #27</a></li>
+</ul>
+</li>
+<li>Run post-simulation analysis using the Docker image specified by the scenario. The analysis scripts and image build are maintained in CARMA Analytics FOTDA.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/23">cdasim-scenario-runner PR #23</a>, <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/26">PR #26</a></li>
+</ul>
+</li>
+</ul>
+<p ><b>Fixes</b></p>
+<ul>
+<li>Set the V2X-Hub simulation spawn location from the scenario configuration.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/22">cdasim-scenario-runner PR #22</a></li>
+</ul>
+</li>
+<li>Create the V2X-Hub JSON log directory with writable permissions so Scenario Runner can collect and clear logs without permission errors.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/31">cdasim-scenario-runner PR #31</a></li>
+</ul>
+</li>
+</ul>
+<p ><b>Other Updates</b></p>
+<ul>
+<li><a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/29">cdasim-scenario-runner PR #29</a>: Update Town10 scenario image references for the Aventador release candidate.</li>
+<li><a href="https://github.com/usdot-fhwa-stol/cdasim-scenario-runner/pull/30">cdasim-scenario-runner PR #30</a>: Update Town10 test-case durations.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md158"></a>
+CDASim</h2>
+<p >CDASim changes improve CARLA and NS-3 coordination, infrastructure registration, simulation configuration, and log output for automated analysis.</p>
+<p ><b>Enhancements</b></p>
+<ul>
+<li>Add support for selecting DSRC or 5G NR configurations for the NS-3 federate.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/273">cdasim PR #273</a>, <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/277">cdasim PR #277</a></li>
+</ul>
+</li>
+<li>Allow CARLA sensor registration using SUMO coordinates, with conversion into the CARLA coordinate frame when selected in the simulation configuration.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/283">cdasim PR #283</a></li>
+</ul>
+</li>
+<li>Use Docker service hostnames instead of fixed container IP addresses in the Town10 CARLA configuration.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/281">cdasim PR #281</a></li>
+</ul>
+</li>
+<li>Add structured CDASim analysis and network-node registration log events while retaining existing human-readable logs.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/286">cdasim PR #286</a>, <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/288">cdasim PR #288</a></li>
+</ul>
+</li>
+</ul>
+<p ><b>Fixes</b></p>
+<ul>
+<li>Use the CARLA vehicle role name consistently across CARLA, MOSAIC, and NS-3, and avoid duplicate vehicle registration.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/284">cdasim PR #284</a></li>
+</ul>
+</li>
+<li>Correct CARMA vehicle position updates and NS-3 network-node activation after the first mobility update.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/285">cdasim PR #285</a></li>
+</ul>
+</li>
+<li>Preserve the configured projected RSU position during network registration to prevent coordinate offsets.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/289">cdasim PR #289</a></li>
+</ul>
+</li>
+<li>Add sender IDs to vehicle and infrastructure V2X transmission logs, and handle unresolved vehicle Docker hostnames without terminating CDASim.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/290">cdasim PR #290</a></li>
+</ul>
+</li>
+<li>Improve CARLA container shutdown by passing termination signals directly to the CARLA process.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/282">cdasim PR #282</a></li>
+</ul>
+</li>
+</ul>
+<p ><b>Other Updates</b></p>
+<ul>
+<li><a href="https://github.com/usdot-fhwa-stol/cdasim/pull/280">cdasim PR #280</a>: Move Scenario Runner into the separate cdasim-scenario-runner repository while preserving its Git history.</li>
+<li><a href="https://github.com/usdot-fhwa-stol/cdasim/pull/278">cdasim PR #278</a>: Update SonarCloud CI and JaCoCo configuration.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md159"></a>
+CARMA-CARLA Integration</h2>
+<p >CARMA-CARLA Integration has been updated to support multiple CARMA vehicles in one CARLA simulation and improve ROS 2 bridge startup and vehicle lifecycle handling.</p>
+<p ><b>Enhancements</b></p>
+<ul>
+<li>Use a configured CARLA role_name when spawning and locating each ego vehicle so multiple vehicles can share the same stack.json configuration.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-carla-integration/pull/119">carma-carla-integration PR #119</a></li>
+</ul>
+</li>
+<li>Publish ROS /clock from CARLA world snapshots independently of ego-vehicle discovery, and monitor ego vehicles as they appear, disappear, or reconnect.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-carla-integration/pull/121">carma-carla-integration PR #121</a></li>
+</ul>
+</li>
+</ul>
+<p ><b>Fixes</b></p>
+<ul>
+<li>Correct vehicle role and sensor ID handling in multi-vehicle simulations.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-carla-integration/pull/120">carma-carla-integration PR #120</a></li>
+</ul>
+</li>
+<li>Prevent a segmentation fault when the CARLA readiness check exits after confirming that CARLA is available.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-carla-integration/pull/123">carma-carla-integration PR #123</a></li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md160"></a>
+Ns3-Federate</h2>
+<p >The release adds containerized ns-3 5G NR V2X network simulation to CDASim. The federate integrates with Eclipse MOSAIC, supports dynamic mobile and infrastructure nodes, and simulates wireless message delivery independently of application-layer message types. The implementation is built on ns-3 3.42, using the CTTC ns-3-dev-v2x-v1.1 source tag, together with the 5G-LENA NR V2X module v2x-1.1.</p>
+<p ><b>Enhancements</b></p>
+<ul>
+<li>Add initial 5G NR support and Docker build capabilities for running NS-3 Federate as a container within CDASim.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/ns3-federate/pull/15">ns3-federate PR #15</a></li>
+</ul>
+</li>
+<li>Add separate DSRC and 5G NR Docker build configurations, allowing users to select the radio technology when building images. DSRC remains the default configuration.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/ns3-federate/pull/18">ns3-federate PR #18</a></li>
+</ul>
+</li>
+<li>Update the federate implementation to align with the newer MOSAIC ns-3 baseline as part of the 5G NR development work.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/ns3-federate/pull/13">ns3-federate PR #13</a></li>
+</ul>
+</li>
+</ul>
+<p ><b>Other Updates</b></p>
+<ul>
+<li><a href="https://github.com/usdot-fhwa-stol/ns3-federate/pull/16">ns3-federate PR #16</a>: Add GitHub Actions workflows for Docker builds, CI, and SonarCloud analysis.</li>
+<li><a href="https://github.com/usdot-fhwa-stol/ns3-federate/pull/17">ns3-federate PR #17</a>: Add changes for NS-3 5G NR integration testing with CDASim.</li>
+<li><a href="https://github.com/usdot-fhwa-stol/ns3-federate/pull/19">ns3-federate PR #19</a>: Update CI/CD workflows to build and publish separate DSRC and 5G NR Docker images, including Docker Scout image comparisons.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md161"></a>
+Other Existing Repositories</h1>
+<h2><a class="anchor" id="autotoc_md162"></a>
+CARMA Config</h2>
+<p >CARMA Config changes update the basic simulation vehicle image and Docker networking for CARMA Platform and CARMA-CARLA Integration.</p>
+<p ><b>Enhancements</b></p>
+<ul>
+<li>Bind CARMA-CARLA Integration's CycloneDDS interface to the vehicle network using CARLA_BRIDGE_ROS_HOST and CYCLONEDDS_URI.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-config/pull/495">carma-config PR #495</a></li>
+</ul>
+</li>
+<li>Include example vehicle calibration files in the platform simulation configuration image.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-config/pull/498">carma-config PR #498</a></li>
+</ul>
+</li>
+<li>Include GlobalParamsOverride.yaml in the basic simulation platform vehicle image.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-config/pull/500">carma-config PR #500</a></li>
+</ul>
+</li>
+</ul>
+<p ><b>Fixes</b></p>
+<ul>
+<li>Start vehicle-registration-service after v2x-ros-driver so the Docker hostname is available before registration with CDASim.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-config/pull/501">carma-config PR #501</a></li>
+</ul>
+</li>
+</ul>
+<p ><b>Other Updates</b></p>
+<ul>
+<li><a href="https://github.com/usdot-fhwa-stol/carma-config/pull/492">carma-config PR #492</a>: Remove the redundant basic simulation vehicle configuration.</li>
+<li><a href="https://github.com/usdot-fhwa-stol/carma-config/pull/502">carma-config PR #502</a>: Update the release candidate image organization and tag for Aventador.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md163"></a>
+CARMA Analytics FOTDA</h2>
+<p >CARMA Analytics FOTDA adds CDASim analysis tooling and updates J2735 message latency analysis.</p>
+<p ><b>Enhancements</b></p>
+<ul>
+<li>Move the CDASim log and MCAP analyzers into CARMA Analytics FOTDA to maintain the analysis scripts in one repository.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-analytics-fotda/pull/138">carma-analytics-fotda PR #138</a></li>
+</ul>
+</li>
+<li>Add the cdasim-data-analysis Docker image and publication workflows. The image includes CDASim and CARMA Platform analysis scripts and supports structured network-node events.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-analytics-fotda/pull/139">carma-analytics-fotda PR #139</a></li>
+</ul>
+</li>
+<li>Add PCAP-to-PCAP and MCAP-to-PCAP J2735 latency analysis, including support for WSMP, signed-message payloads, and latency results by message type.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/carma-analytics-fotda/pull/132">carma-analytics-fotda PR #132</a>, <a href="https://github.com/usdot-fhwa-stol/carma-analytics-fotda/pull/136">carma-analytics-fotda PR #136</a></li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md164"></a>
+V2X ROS Driver</h2>
+<p ><b>Enhancements</b></p>
+<ul>
+<li>Allow UDP radio endpoints to be configured with Docker DNS hostnames in addition to IPv4 addresses.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/v2x-ros-driver/pull/164">v2x-ros-driver PR #164</a></li>
+</ul>
+</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md165"></a>
+EVC SUMO</h2>
+<p >EVC SUMO has been updated to support deployment through CDASim Scenario Runner, improve access to virtual controller SNMP services, and enable SPaT forwarding to V2X-Hub instances using Docker DNS hostnames.</p>
+<p ><b>Enhancements</b></p>
+<ul>
+<li>Add a process to generate the PyEOS database file required to run EVC through Scenario Runner.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/evc-sumo/pull/13">evc-sumo PR #13</a></li>
+</ul>
+</li>
+<li>Add configurable SPaT forwarding from virtual controllers to V2X-Hub instances using Docker DNS hostnames. Forwarding routes are provided through the EVC_SPAT_FORWARDING_JSON environment variable, with socat relays that retry after temporary connection or DNS resolution failures.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/evc-sumo/pull/14">evc-sumo PR #14</a>, <a href="https://github.com/usdot-fhwa-stol/evc-sumo/pull/15">evc-sumo PR #15</a></li>
+</ul>
+</li>
+</ul>
+<p ><b>Fixes</b></p>
+<ul>
+<li>Add socat forwarding to make EVC SNMP services listening on the loopback interface accessible from outside the container, supporting connections to multiple virtual controllers.<ul>
+<li>Pull Requests: <a href="https://github.com/usdot-fhwa-stol/evc-sumo/pull/12">evc-sumo PR #12</a></li>
+</ul>
+</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md166"></a>
+Version 4.14.0, released Sep 30th 2026</h1>
+<h2><a class="anchor" id="autotoc_md167"></a>
 Summary</h2>
 <p >The CARMA System 4.14.0 release includes the following significant updates:</p>
 <ul>
@@ -99,9 +347,9 @@ Summary</h2>
 <li><b>Simplified Global ROS Parameter Configuration</b>: A global parameter override file (GlobalParamsOverride.yaml) has been added to CARMA Config and CARMA Messenger Config. This allows operators to configure parameters for CARMA Platform and CARMA Messenger packages, including packages in related repositories, from a single location without creating Docker volume mounts for individual packages.</li>
 <li><b>Improved ROS Logging Configuration</b>: Logging behavior has been improved across CARMA Platform and related repositories. Operators can now configure ROS log levels for software libraries directly through CARMA Config.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md156"></a>
+<h1><a class="anchor" id="autotoc_md168"></a>
 Changes to Key Existing Repositories</h1>
-<h2><a class="anchor" id="autotoc_md157"></a>
+<h2><a class="anchor" id="autotoc_md169"></a>
 CARMA Platform</h2>
 <p >In this release, CARMA Platform has been upgraded from SAE J2735 2016 to SAE J2735 2024. Additionally, CARMA Platform has been updated to support a global parameter override file in CARMA Config, to enable ROS log levels to be configured for software libraries in CARMA Config, to apply collision checking (via the <a class="el" href="namespaceyield__plugin.html">yield_plugin</a>) to all planned trajectories, along with other minor enhancements and fixes.</p>
 <p ><b>Enhancements</b></p>
@@ -140,7 +388,7 @@ CARMA Platform</h2>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-platform/pull/2624">carma-platform PR #2624</a>: Update Doxygen version to 4.10.0.</li>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-platform/pull/2660">carma-platform PR #2660</a>: Add manual trigger ability for several important CI operations.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md158"></a>
+<h2><a class="anchor" id="autotoc_md170"></a>
 CARMA Messenger</h2>
 <p >In this release, CARMA Messenger has been upgraded from SAE J2735 2016 to SAE J2735 2024. Additionally, implementation updates have been made to support a global parameter override file in carma-messenger-config.</p>
 <p ><b>Enhancements</b></p>
@@ -163,7 +411,7 @@ CARMA Messenger</h2>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-messenger/pull/283">carma-messenger PR #283</a>: Update Doxygen version to 4.10.0.</li>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-messenger/pull/299">carma-messenger PR #299</a>: Update README status badges.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md159"></a>
+<h2><a class="anchor" id="autotoc_md171"></a>
 CARMA Streets</h2>
 <p >In this release, CARMA Streets has been updated to support V2X Hub version selection during initialization, improve the SDSM publishing rate, and add necessary configuration settings to resolve the Kafka broker IP when V2X Hub is running on the host network.</p>
 <p ><b>Enhancements</b></p>
@@ -190,7 +438,7 @@ CARMA Streets</h2>
 <ul>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-streets/pull/449">carma-streets PR #449</a>: Update Doxygen version to 4.5.1.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md160"></a>
+<h1><a class="anchor" id="autotoc_md172"></a>
 Other Existing Repositories</h1>
 <p >A global parameter override file (GlobalParamsOverride.yaml) has been added to CARMA Config, allowing operators to easily re-configure parameters for packages within CARMA Platform (and its related repositories) without needing to create docker volumes to multiple packages. This update was applied to the following repositories:</p>
 <table class="markdownTable">
@@ -228,7 +476,7 @@ Other Existing Repositories</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">CARMA Web UI   </td><td class="markdownTableBodyNone"><a href="https://github.com/usdot-fhwa-stol/carma-web-ui/pull/189">carma-web-ui PR #189</a>   </td></tr>
 </table>
-<h2><a class="anchor" id="autotoc_md161"></a>
+<h2><a class="anchor" id="autotoc_md173"></a>
 CARMA Config</h2>
 <p >In this release, CARMA Config adds a global parameter override file (GlobalParamsOverride.yaml), which makes it easier for operators to re-configure parameters for packages within CARMA Platform (and its related repositories). Additionally, this release includes updates that enable operators to set the ROS log level for CARMA Platform software libraries from CARMA Config. Finally, the Docker Compose files have been updated to provide CUDA access to the carma-platform docker service.</p>
 <p ><b>Enhancements</b></p>
@@ -255,7 +503,7 @@ CARMA Config</h2>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-config/pull/486">carma-config PR #486</a>: Remove demo config from develop.</li>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-config/pull/480">carma-config PR #480</a>: Update platform image and README.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md162"></a>
+<h2><a class="anchor" id="autotoc_md174"></a>
 CARMA Msgs</h2>
 <p >In this release, ROS message definitions are updated from the SAE J2735 2016 standard to the SAE J2735 2024 standard.</p>
 <p ><b>Enhancements</b></p>
@@ -267,7 +515,7 @@ CARMA Msgs</h2>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-msgs/pull/274">carma-msgs PR #274</a>: Fix BIT STRING encoding for V2X messages.</li>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-msgs/pull/275">carma-msgs PR #275</a>: Revert to the shorthand name and array for dow in DayOfWeek.msg.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md163"></a>
+<h2><a class="anchor" id="autotoc_md175"></a>
 V2X ROS Conversion</h2>
 <p >In this release, V2X ROS Conversion is updated from the SAE J2735 2016 standard to the SAE J2735 2024 standard. Additionally, README documentation has been improved, and processing of inbound messages has been enhanced to reduce dropped incoming messages.</p>
 <p ><b>Enhancements</b></p>
@@ -291,7 +539,7 @@ V2X ROS Conversion</h2>
 <ul>
 <li><a href="https://github.com/usdot-fhwa-stol/v2x-ros-conversion/pull/31">v2x-ros-conversion PR #31</a>: Documentation improvements in README.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md164"></a>
+<h2><a class="anchor" id="autotoc_md176"></a>
 V2X ROS Driver</h2>
 <p >In this release, V2X ROS Driver adds support for MQTT protocol for use with Ettifos OBUs, along with improved documentation throughout the repository. Additionally, as part of this release, V2X ROS Driver has been verified to support SCMS-enabled V2X communications with both Commsignia and Ettifos OBUs.</p>
 <p ><b>Enhancements</b></p>
@@ -314,7 +562,7 @@ V2X ROS Driver</h2>
 <li><a href="https://github.com/usdot-fhwa-stol/v2x-ros-driver/pull/149">v2x-ros-driver PR #149</a>: Add a new v2x_decoder_forwarder.py script, which can be useful for developers and testers to receive, decode, and forward SAE J2735 V2X Messages as a JSON string to a remote server.</li>
 <li><a href="https://github.com/usdot-fhwa-stol/v2x-ros-driver/pull/157">v2x-ros-driver PR #157</a>, <a href="https://github.com/usdot-fhwa-stol/v2x-ros-driver/pull/159">v2x-ros-driver PR #159</a>, <a href="https://github.com/usdot-fhwa-stol/v2x-ros-driver/pull/152">v2x-ros-driver PR #152</a>: Documentation improvements in README.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md165"></a>
+<h2><a class="anchor" id="autotoc_md177"></a>
 CARMA Utils</h2>
 <p >In this release, logging behavior of CARMA Platform is improved and fixed.</p>
 <p ><b>Enhancements</b></p>
@@ -324,7 +572,7 @@ CARMA Utils</h2>
 </ul>
 </li>
 </ul>
-<h2><a class="anchor" id="autotoc_md166"></a>
+<h2><a class="anchor" id="autotoc_md178"></a>
 Autoware.Auto and Autoware.AI</h2>
 <p >In this release, CI is updated to build and test only the packages needed for CARMA Platform, and a build fix is applied for rclcpp logging macros.</p>
 <p ><b>Fixes</b></p>
@@ -337,9 +585,9 @@ Autoware.Auto and Autoware.AI</h2>
 <li><a href="https://github.com/usdot-fhwa-stol/autoware.ai/pull/294">autoware.ai PR #294</a>, <a href="https://github.com/usdot-fhwa-stol/autoware.auto/pull/43">autoware.auto PR #43</a>: Optimizes builds by explicitly declaring the packages and dependencies required for CARMA Platform, reducing the Autoware build from 205 to 65 packages.</li>
 <li><a href="https://github.com/usdot-fhwa-stol/autoware.ai/pull/295">autoware.ai PR #295</a>, <a href="https://github.com/usdot-fhwa-stol/autoware.auto/pull/44">autoware.auto PR #44</a>: Add GitHub Actions CI to build and test only packages required for CARMA Platform.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md167"></a>
+<h1><a class="anchor" id="autotoc_md179"></a>
 Private Repositories</h1>
-<h2><a class="anchor" id="autotoc_md168"></a>
+<h2><a class="anchor" id="autotoc_md180"></a>
 CARMA Vehicle Calibration</h2>
 <p >In this release, visualization meshes are added for the work zone geofence and emergency vehicle, and route and map files are added for the black Pacifica.</p>
 <p ><b>Enhancements</b></p>
@@ -351,7 +599,7 @@ CARMA Vehicle Calibration</h2>
 <ul>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-vehicle-calibration/pull/147">carma-vehicle-calibration PR #147</a>: Correct the license for the white Pacifica.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md169"></a>
+<h2><a class="anchor" id="autotoc_md181"></a>
 STOL J2735</h2>
 <p >In this release, J2945 Road Geometry and Attributes message support is added to the 2024 J2735 packages.</p>
 <p ><b>Enhancements</b></p>
@@ -362,9 +610,9 @@ STOL J2735</h2>
 <ul>
 <li><a href="https://github.com/usdot-fhwa-stol/stol-j2735/pull/36">stol-j2735 PR #36</a>: Add workflow dispatch.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md170"></a>
+<h1><a class="anchor" id="autotoc_md182"></a>
 Version 4.13.0, released July 16th 2026</h1>
-<h2><a class="anchor" id="autotoc_md171"></a>
+<h2><a class="anchor" id="autotoc_md183"></a>
 Summary</h2>
 <p >The CARMA System 4.13.0 release includes the following significant updates:</p>
 <ul>
@@ -374,11 +622,11 @@ Summary</h2>
 <li>Carla-sensor-lib went through a CARLA 0.10.0 modernization pass.</li>
 <li>Cdasim-config picked up Town10 EVC configuration and a fix for the move-over-law lane-change scenario.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md172"></a>
+<h1><a class="anchor" id="autotoc_md184"></a>
 Changes to Key Existing Repositories</h1>
-<h2><a class="anchor" id="autotoc_md173"></a>
+<h2><a class="anchor" id="autotoc_md185"></a>
 CDASim</h2>
-<h3><a class="anchor" id="autotoc_md174"></a>
+<h3><a class="anchor" id="autotoc_md186"></a>
 CDASim ROS2 Migration</h3>
 <p ><b>Enhancements</b></p>
 <ul>
@@ -400,7 +648,7 @@ CDASim ROS2 Migration</h3>
 <li><a href="https://github.com/usdot-fhwa-stol/cdasim/pull/264">cdasim PR #264</a>, <a href="https://github.com/usdot-fhwa-stol/cdasim/pull/260">cdasim PR #260</a>: ROS2 migration Phase 2/3 integration testing.</li>
 <li><a href="https://github.com/usdot-fhwa-stol/cdasim/pull/266">cdasim PR #266</a>: Merge ROS2 upgrade into develop.</li>
 </ul>
-<h3><a class="anchor" id="autotoc_md175"></a>
+<h3><a class="anchor" id="autotoc_md187"></a>
 CDASim CARLA–MOSAIC Bridge</h3>
 <p ><b>Enhancements</b></p>
 <ul>
@@ -413,7 +661,7 @@ CDASim CARLA–MOSAIC Bridge</h3>
 </ul>
 </li>
 </ul>
-<h3><a class="anchor" id="autotoc_md176"></a>
+<h3><a class="anchor" id="autotoc_md188"></a>
 CDASim Automated Regression Test Tool</h3>
 <blockquote class="doxtable">
 <p >&zwj;<b>Note:</b> The changes below represent an initial version of the automated regression testing tool, developed as part of an ITS demo. The tool is still under active development and is not yet complete. </p>
@@ -461,7 +709,7 @@ CDASim Automated Regression Test Tool</h3>
 <li><a href="https://github.com/usdot-fhwa-stol/cdasim/pull/267">cdasim PR #267</a>: Removed the ns3 docker setup from the docker build.</li>
 <li><a href="https://github.com/usdot-fhwa-stol/cdasim/pull/269">cdasim PR #269</a>: Updated CARMA Messenger to support a new test plan.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md177"></a>
+<h2><a class="anchor" id="autotoc_md189"></a>
 Carma Carla Integration</h2>
 <p >This release migrates the CARLA-CARMA ROS bridge from ROS1 to ROS2 (Humble) the largest single piece of work in this release and includes the CI/CD fixes needed to support the new ROS2 branch.</p>
 <p ><b>Enhancements</b></p>
@@ -492,7 +740,7 @@ Carma Carla Integration</h2>
 </li>
 <li><a href="https://github.com/usdot-fhwa-stol/carma-carla-integration/pull/114">carma-carla-integration PR #114</a>: Merge ROS2 upgrades into develop.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md178"></a>
+<h2><a class="anchor" id="autotoc_md190"></a>
 Cdasim Config</h2>
 <p >This release adds Town10 configuration with the move-over-law lane-change scenario.</p>
 <p ><b>Enhancements</b></p>
@@ -528,7 +776,7 @@ Cdasim Config</h2>
 </li>
 <li><a href="https://github.com/usdot-fhwa-stol/cdasim-config/pull/50">cdasim-config PR #50</a>: Merge ROS2 upgrade into develop.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md179"></a>
+<h2><a class="anchor" id="autotoc_md191"></a>
 Carma NS3 Adapter</h2>
 <p ><b>Enhancements</b></p>
 <ul>
@@ -541,7 +789,7 @@ Carma NS3 Adapter</h2>
 </ul>
 </li>
 </ul>
-<h2><a class="anchor" id="autotoc_md180"></a>
+<h2><a class="anchor" id="autotoc_md192"></a>
 Carla Sensor Lib</h2>
 <p ><b>Enhancements</b></p>
 <ul>
@@ -554,9 +802,9 @@ Carla Sensor Lib</h2>
 <ul>
 <li><a href="https://github.com/usdot-fhwa-stol/carla-sensor-lib/pull/24">carla-sensor-lib PR #24</a>: Updated docker network configuration and removed an unsafe logging call ahead of phase 3 network testing and added CARLA 0.10.0 configuration support.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md181"></a>
+<h1><a class="anchor" id="autotoc_md193"></a>
 Version 4.11.0, released Aug 14th, 2025</h1>
-<h2><a class="anchor" id="autotoc_md182"></a>
+<h2><a class="anchor" id="autotoc_md194"></a>
 &lt;strong&gt;Summary&lt;/strong&gt;</h2>
 <p >The CARMA System 4.11.0 release includes the following significant updates:</p>
 <ul>
@@ -679,7 +927,7 @@ Version 4.11.0, released Aug 14th, 2025</h1>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Oct 6 2026 16:07:09 for Carma-platform by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.4 </li>
+    <li class="footer">Generated on Fri Nov 6 2026 15:32:14 for Carma-platform by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.4 </li>
   </ul>
 </div>
 </body>

@@ -1,5 +1,17 @@
 var NAVTREEINDEX35 =
 {
+"sci__strategic__plugin_8cpp.html#aeb7eb09c545674de7ccd8be538ee7d8e":[60,0,40,2,1,1],
+"sci__strategic__plugin_8cpp_source.html":[60,0,40,2,1],
+"sci__strategic__plugin_8hpp.html":[60,0,40,0,0],
+"sci__strategic__plugin_8hpp.html#a566a001705be58d1fa9b8b13ba6e3677":[60,0,40,0,0,2],
+"sci__strategic__plugin_8hpp.html#a566a001705be58d1fa9b8b13ba6e3677a0614364ce8a300e7a392919c4753d8a8":[60,0,40,0,0,2,2],
+"sci__strategic__plugin_8hpp.html#a566a001705be58d1fa9b8b13ba6e3677aa3ecbb35a47d32c1522462f894760117":[60,0,40,0,0,2,0],
+"sci__strategic__plugin_8hpp.html#a566a001705be58d1fa9b8b13ba6e3677ae56f9187e18e7976a4565df987d0962e":[60,0,40,0,0,2,1],
+"sci__strategic__plugin_8hpp_source.html":[60,0,40,0,0],
+"sci__strategic__plugin_8launch_8py.html":[60,0,40,1,0],
+"sci__strategic__plugin_8launch_8py.html#a671440ed74ec49fde9455203b9f02f22":[60,0,40,1,0,0],
+"sci__strategic__plugin_8launch_8py_source.html":[60,0,40,1,0],
+"sci__strategic__plugin__config_8hpp.html":[60,0,40,0,1],
 "sci__strategic__plugin__config_8hpp_source.html":[60,0,40,0,1],
 "sdsm__to__detection__list__component_8cpp.html":[60,0,7,3,14],
 "sdsm__to__detection__list__component_8cpp_source.html":[60,0,7,3,14],
@@ -237,17 +249,5 @@ var NAVTREEINDEX35 =
 "structapproaching__emergency__vehicle__plugin_1_1Config.html#acd12c1b7c7c6546c81679ace095f0c7c":[58,0,0,3,16],
 "structapproaching__emergency__vehicle__plugin_1_1Config.html#ad8731d21c88e346dd0d379680afdde72":[59,0,0,2,14],
 "structapproaching__emergency__vehicle__plugin_1_1Config.html#ad8731d21c88e346dd0d379680afdde72":[58,0,0,3,14],
-"structapproaching__emergency__vehicle__plugin_1_1Config.html#ae1af2f64a5f86e70ea737bb9b0370cdd":[59,0,0,2,15],
-"structapproaching__emergency__vehicle__plugin_1_1Config.html#ae1af2f64a5f86e70ea737bb9b0370cdd":[58,0,0,3,15],
-"structapproaching__emergency__vehicle__plugin_1_1Config.html#ae64572ff061924d56fa9998852a2a945":[59,0,0,2,19],
-"structapproaching__emergency__vehicle__plugin_1_1Config.html#ae64572ff061924d56fa9998852a2a945":[58,0,0,3,19],
-"structapproaching__emergency__vehicle__plugin_1_1Config.html#afe9dff631c6c75497bbecfe6f6029753":[58,0,0,3,23],
-"structapproaching__emergency__vehicle__plugin_1_1Config.html#afe9dff631c6c75497bbecfe6f6029753":[59,0,0,2,23],
-"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html":[59,0,0,3],
-"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html":[58,0,0,4],
-"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a2d25462696d7933e72bc33239c42287d":[58,0,0,4,9],
-"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a2d25462696d7933e72bc33239c42287d":[59,0,0,3,9],
-"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a530fa1cfa45c494906acb6d55da222e7":[59,0,0,3,2],
-"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a530fa1cfa45c494906acb6d55da222e7":[58,0,0,4,2],
-"structapproaching__emergency__vehicle__plugin_1_1ErvInformation.html#a54055d98a4a44a8b89d7e69b1c161f0b":[59,0,0,3,8]
+"structapproaching__emergency__vehicle__plugin_1_1Config.html#ae1af2f64a5f86e70ea737bb9b0370cdd":[59,0,0,2,15]
 };

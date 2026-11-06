@@ -1,5 +1,17 @@
 var NAVTREEINDEX41 =
 {
+"structstop__and__wait__plugin_1_1PointSpeedPair.html":[58,0,87,0],
+"structstop__and__wait__plugin_1_1PointSpeedPair.html#a3d257f2cca23d430a1d2e9aba23bc4ad":[59,0,42,0,0],
+"structstop__and__wait__plugin_1_1PointSpeedPair.html#a3d257f2cca23d430a1d2e9aba23bc4ad":[58,0,87,0,0],
+"structstop__and__wait__plugin_1_1PointSpeedPair.html#a61c3ee612840498ba6aea200ffeb75de":[59,0,42,0,1],
+"structstop__and__wait__plugin_1_1PointSpeedPair.html#a61c3ee612840498ba6aea200ffeb75de":[58,0,87,0,1],
+"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html":[59,0,43,1],
+"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html":[58,0,89,1],
+"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a61d4e5ddebd38a6d79e7570cefafb65f":[58,0,89,1,7],
+"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a61d4e5ddebd38a6d79e7570cefafb65f":[59,0,43,1,7],
+"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a6b8043e3616dadcce737da3f62ca3c4a":[58,0,89,1,3],
+"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a6b8043e3616dadcce737da3f62ca3c4a":[59,0,43,1,3],
+"structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a8dd93c17a9ba137e5007c7a074f4f0d3":[59,0,43,1,5],
 "structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a8dd93c17a9ba137e5007c7a074f4f0d3":[58,0,89,1,5],
 "structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a8feb9b8113d935f5b3774e7fa85a7654":[59,0,43,1,4],
 "structstop__controlled__intersection__tactical__plugin_1_1StopControlledIntersectionTacticalPluginConfig.html#a8feb9b8113d935f5b3774e7fa85a7654":[58,0,89,1,4],
@@ -237,17 +249,5 @@ var NAVTREEINDEX41 =
 "trajectory__visualizer__launch_8py_source.html":[60,0,50,1,0],
 "transforms_8launch_8py.html":[60,0,5,0,8],
 "transforms_8launch_8py.html#a13fd6834bb02a04f4c2dcf48fcd2cd5a":[60,0,5,0,8,0],
-"transforms_8launch_8py_source.html":[60,0,5,0,8],
-"tree__planner_8cpp.html":[60,0,2,2,9],
-"tree__planner_8cpp_source.html":[60,0,2,2,9],
-"tree__planner_8hpp.html":[60,0,2,0,14],
-"tree__planner_8hpp.html#aee6a66f92c1554f3d30b9a2362cfef86":[60,0,2,0,14,1],
-"tree__planner_8hpp_source.html":[60,0,2,0,14],
-"ui_8launch_8py.html":[60,0,5,0,9],
-"ui_8launch_8py.html#a148c770b4109d293449a5e8d60732081":[60,0,5,0,9,0],
-"ui_8launch_8py_source.html":[60,0,5,0,9],
-"units__extensions_8hpp.html":[60,0,7,1,0,12],
-"units__extensions_8hpp.html#a30f1468aa12460e035c86bf6eef7a871":[60,0,7,1,0,12,7],
-"units__extensions_8hpp.html#a341883d4fecaa52d2ee6d3e043851014":[60,0,7,1,0,12,8],
-"units__extensions_8hpp.html#a35984671425a5d2c124e510acb09d4f9":[60,0,7,1,0,12,9]
+"transforms_8launch_8py_source.html":[60,0,5,0,8]
 };
